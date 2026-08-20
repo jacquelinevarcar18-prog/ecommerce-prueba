@@ -17,12 +17,17 @@ function Home() {
     try {
       setLoading(true)
       const response = await fetch('https://fakestoreapi.com/products') // API de prueba para productos
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`)
+      }
+      
       const data = await response.json()
       setProducts(data)
       setError(null)
     } catch (err) {
       setError('Error al cargar los productos')
-      console.error(err)
+      console.error('Error completo:', err)
     } finally {
       setLoading(false)
     }
@@ -31,6 +36,11 @@ function Home() {
   const fetchCategories = async () => {
     try {
       const response = await fetch('https://fakestoreapi.com/products/categories')
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`)
+      }
+      
       const data = await response.json()
       setCategories(data)
     } catch (err) {
