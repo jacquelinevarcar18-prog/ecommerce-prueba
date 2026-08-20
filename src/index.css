@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FFFBF0;
+}
+
+.product-image {
+  height: 200px;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.card {
+  transition: transform 0.2s;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.cart-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.badge-cart {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  font-size: 0.75rem;
+}
+
+.navbar {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.footer {
+  margin-top: auto;
+  padding-top: 2rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border-top: 3px solid #E30613;
+  flex-shrink: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Botones estilo Elektra */
+.btn-elektra {
+  background-color: #FFC800;
+  border-color: #FFC800;
+  color: #000;
+  font-weight: 600;
+}
+
+.btn-elektra:hover {
+  background-color: #E6B400;
+  border-color: #E6B400;
+  color: #000;
+}
+
+.btn-elektra:active,
+.btn-elektra:focus {
+  background-color: #E6B400 !important;
+  border-color: #E6B400 !important;
+  color: #000 !important;
+  box-shadow: 0 0 0 0.2rem rgba(255, 200, 0, 0.5) !important;
+}
+
+.btn-outline-elektra {
+  border-color: #FFC800;
+  color: #FFC800;
+  background-color: transparent;
+  font-weight: 600;
+}
+
+.btn-outline-elektra:hover {
+  background-color: #FFC800;
+  border-color: #FFC800;
+  color: #000;
+}
+
+.btn-outline-elektra:active,
+.btn-outline-elektra:focus {
+  background-color: #FFC800 !important;
+  border-color: #FFC800 !important;
+  color: #000 !important;
+  box-shadow: 0 0 0 0.2rem rgba(255, 200, 0, 0.5) !important;
+}
